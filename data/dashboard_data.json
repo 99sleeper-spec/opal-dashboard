@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:00:15.045406",
+  "updated_at": "2026-12-20T08:00:15.149735",
   "vehicle": {
     "year": 2024,
     "model": "Model Y Performance",
@@ -15,17 +15,17 @@
     "total_fuel_savings": 2355.13,
     "avg_gas_equiv_mpg": 75.7,
     "breakeven": {
-      "net_savings": -189.53,
+      "net_savings": -210.19,
       "fuel_savings": 2355.13,
-      "maintenance_savings": 837.74,
-      "insurance_cost": 3382.4,
-      "breakeven_pct": -0.5,
+      "maintenance_savings": 844.54,
+      "insurance_cost": 3409.86,
+      "breakeven_pct": -0.6,
       "months_remaining": null,
       "tesla_premium": 38030.0
     },
-    "resale_value": 37500
+    "resale_value": 37448
   },
-  "ai_insight": "## Weekly Tesla Check-In | Week of June 3, 2026\n\n**Zero miles driven this week** \u2014 looks like the car stayed parked, so there's not much new efficiency data to dig into, but the last two charges before the week went quiet tell a genuinely encouraging story: you bounced back from a 112.4 MPGe session on June 1 to **121.6 MPGe on June 3**, which suggests that RR tire sitting stubbornly at **40.2 PSI** (flagged 30+ consecutive sessions now) is costing you real range every time you let it slide. Your cumulative fuel savings just crossed **$2,355.13**, which is a satisfying milestone, but zooming out, the breakeven math is still a grind \u2014 you're **$189.53 in the red** on net savings when you fold in that $3,382 insurance premium hit, and with your Tesla now worth **$37,500 against a $46,630 purchase price**, the $38,030 premium to recoup isn't shrinking as fast as you'd like. **This week's one action item is simple: get that rear-right tire inspected for a slow leak** \u2014 30+ sessions of documented pressure loss isn't a coincidence, and even recovering 2-3 MPGe consistently would accelerate your savings rate meaningfully. The fun surprise in the data? Gas dropping to **$3.90/gal** while your home rate holds at **$0.1154/kWh** means your effective \"fuel cost advantage\" is actually *widening* \u2014 every mile you drive is working harder for you than it was a year ago.",
+  "ai_insight": "## Weekly Tesla Report \u2014 Week of June 3, 2026\n\n**Quiet week on the odometer** \u2014 zero miles logged this week, so there's nothing new to analyze in terms of driving efficiency, but your last two charges tell a genuinely encouraging story: you bounced back from 112.4 MPGe on June 1 to **121.6 MPGe on June 3**, which tracks almost perfectly with that RR tire recovering from its 37.7 PSI low back up to 40.2 PSI \u2014 roughly a **9 MPGe swing from tire pressure alone**, which is a pretty striking real-world demonstration of rolling resistance math. Your cumulative savings just crossed **$2,355.13**, and on the break-even front you're sitting at **-$210.19 net** against that $38,030 Tesla premium, meaning fuel savings ($2,355) and maintenance savings ($844) are doing real work, but the $3,409 insurance premium increase is the single biggest anchor on your payoff timeline right now. The good news is you're chipping away \u2014 roughly **$15\u201316 per charge** at your current home rate and gas prices \u2014 but that RR tire is still 1.8 PSI below target after **30+ consecutive flagged sessions**, and getting it professionally inspected is genuinely the highest-ROI action you can take this week. Here's the surprising part: **that one slow leak has likely cost you the equivalent of several dollars in unnecessary energy waste** over those 30 sessions \u2014 small per charge, but it adds up against a break-even clock that every dollar counts on.",
   "charge_history": [
     {
       "date": "2024-08-04",
